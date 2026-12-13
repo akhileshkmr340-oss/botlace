@@ -1,6 +1,6 @@
 # Notices
 
-© 2026 Akhilesh Singh. All rights reserved. Botlace™ and the Botlace logo are trademarks of Akhilesh Singh.
+© 2026 Botlace. All rights reserved. Botlace™ and the Botlace logo are trademarks of Botlace.
 
 Botlace is proprietary. It is **not** open source, and nothing in this repository is offered under an open-source licence. See [LICENSE](LICENSE).
 
