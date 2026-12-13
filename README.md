@@ -15,6 +15,7 @@ The Botlace software is not in this repository. Copies are given personally by B
 | Path | What |
 |---|---|
 | `index.html` | The landing page |
+| `projects.html` | Botlace Projects: how it works, scope, and the brief maker for "Submit a project" |
 | `assets/img/` | Logo, mark and icons |
 | `assets/graphics/` | Social graphics and the Daily Dispatch card |
 | `assets/video/` | 720p launch videos and poster |
