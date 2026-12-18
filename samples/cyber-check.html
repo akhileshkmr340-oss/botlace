@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<!-- Botlace™ website. © 2026 Botlace. All rights reserved. Botlace™ and the Botlace logo are trademarks of Botlace. See LICENSE. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Cyber Basics self-check · Botlace™</title>
+<meta name="description" content="A free 15-question cyber self-check for small businesses, schools and nonprofits in any country. Answers stay in your browser.">
+<meta name="author" content="Botlace">
+<meta name="theme-color" content="#04140d">
+<meta property="og:title" content="Free Cyber Basics self-check · Botlace™">
+<meta property="og:description" content="A free 15-question cyber self-check for small businesses, schools and nonprofits in any country. Answers stay in your browser.">
+<meta property="og:image" content="https://botlace.in/assets/video/poster-16x9.jpg">
+<link rel="icon" type="image/svg+xml" href="../assets/img/botlace-icon.svg">
+<link rel="preload" href="../assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(../assets/fonts/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--bg:#04140d;--bg2:#0a2219;--g:#00a86b;--leaf:#2fd193;--pink:#ff5c8a;--blush:#ffd6e0;--ink:#0a0a0a;--paper:#fff;--mut:rgba(255,255,255,.72);--line:rgba(255,255,255,.12);--max:1120px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Schibsted Grotesk",Inter,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:#fff;line-height:1.55;font-size:18px;-webkit-font-smoothing:antialiased}
+a{color:var(--leaf)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blush);outline-offset:3px;border-radius:6px}
+img,video{display:block;max-width:100%;height:auto}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--ink);padding:8px 14px;border-radius:8px;z-index:9}
+.skip:focus{left:8px}
+/* header */
+header.top{position:sticky;top:0;z-index:5;background:rgba(4,20,13,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:22px;letter-spacing:-.02em}
+.tile{width:36px;height:36px;background:#fff;border-radius:10px;display:grid;place-items:center}
+.tile img{width:26px;height:26px}
+.lace{color:var(--leaf)}
+sup.tm{font-size:.5em;font-weight:700;margin-left:1px}
+nav ul{display:flex;gap:22px;list-style:none}
+nav a{color:var(--mut);text-decoration:none;font-size:15px;font-weight:600}
+nav a:hover{color:#fff}
+@media(max-width:760px){nav{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:96px 0 72px}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none}
+.kicker{font-weight:700;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--leaf)}
+h1{font-size:clamp(40px,7vw,84px);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:18px 0 22px;max-width:15ch}
+.lead{font-size:clamp(18px,2.2vw,22px);color:var(--mut);max-width:52ch}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pill{border:1.5px solid var(--line);border-radius:999px;padding:7px 16px;font-size:15px;font-weight:700}
+.pill.c{background:rgba(47,209,147,.14);border-color:var(--leaf);color:var(--leaf)}
+.pill.p{background:rgba(255,92,138,.12);border-color:var(--pink);color:var(--blush)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-block;padding:13px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.primary{background:var(--g);color:#fff}
+.btn.primary:hover{background:#00bf7a}
+.btn.ghost{border:1.5px solid var(--line);color:#fff}
+.btn.ghost:hover{border-color:#fff}
+/* sections */
+section{padding:84px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(30px,4.4vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:800;margin:12px 0 18px;max-width:22ch}
+.sub{color:var(--mut);max-width:60ch}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:40px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card h3{font-size:20px;letter-spacing:-.01em;margin:10px 0 8px}
+.card p{color:var(--mut);font-size:16px}
+.num{font-weight:800;color:var(--leaf);font-size:15px;letter-spacing:.1em}
+/* video */
+.video{display:grid;grid-template-columns:1.7fr 1fr;gap:20px;margin-top:36px;align-items:start}
+.video video{width:100%;border-radius:16px;background:#000;border:1px solid var(--line)}
+.video .v-vert{max-width:300px}
+@media(max-width:760px){.video{grid-template-columns:1fr}.video .v-vert{max-width:100%}}
+.note{font-size:14px;color:var(--mut);margin-top:14px}
+/* dispatch */
+.dispatch{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;margin-top:36px;align-items:start}
+@media(max-width:860px){.dispatch{grid-template-columns:1fr}}
+.dispatch img{border-radius:16px;border:1px solid var(--line)}
+.dispatch .date{color:var(--blush);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.dispatch h3{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin:10px 0 14px}
+.dispatch .try{background:rgba(47,209,147,.1);border-left:4px solid var(--leaf);padding:14px 18px;border-radius:0 12px 12px 0;margin:18px 0}
+.dispatch ul{margin:8px 0 0 20px;color:var(--mut);font-size:16px}
+.aig{display:inline-block;background:rgba(255,214,224,.12);border:1.5px solid rgba(255,214,224,.55);color:var(--blush);font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:36px}
+.gallery figure{background:var(--bg2);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.gallery img{width:100%;height:auto}
+.gallery figcaption{padding:12px 16px;font-size:14px;color:var(--mut)}
+/* charter */
+.charter{background:var(--g)}
+.charter .kicker{color:#eafff5}
+.charter .sub{color:rgba(255,255,255,.88)}
+.charter ol{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:34px;counter-reset:c}
+.charter li{background:rgba(4,20,13,.22);border-radius:16px;padding:20px 22px;counter-increment:c;font-size:16px}
+.charter li::before{content:"0" counter(c);display:block;font-weight:800;color:#eafff5;font-size:14px;letter-spacing:.1em;margin-bottom:6px}
+.charter li b{display:block;font-size:19px;margin-bottom:4px}
+/* run */
+.run{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+@media(max-width:860px){.run{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--leaf);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+td:last-child{color:var(--mut)}
+.steps{counter-reset:s;list-style:none}
+.steps li{counter-increment:s;padding:10px 0 10px 44px;position:relative;border-bottom:1px solid var(--line);font-size:16px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:28px;height:28px;border-radius:50%;background:rgba(47,209,147,.16);color:var(--leaf);font-weight:800;display:grid;place-items:center;font-size:14px}
+.callout{margin-top:22px;border:1.5px solid var(--pink);background:rgba(255,92,138,.08);border-radius:16px;padding:20px 22px;font-size:16px}
+.callout b{color:var(--blush)}
+/* footer */
+footer{border-top:1px solid var(--line);padding:44px 0 56px;font-size:14px;color:var(--mut)}
+footer .wrap{display:grid;gap:14px}
+footer .legal{max-width:80ch}
+.tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 12px;border-radius:999px;background:rgba(47,209,147,.14);color:var(--leaf)}
+.tag.p{background:rgba(255,92,138,.12);color:var(--blush)}
+.card ul{margin:12px 0 0 20px;color:var(--mut);font-size:16px}
+.card ul li{margin:4px 0}
+.card .who{font-size:15px;color:#fff;font-weight:700;margin-top:14px}
+
+.q{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:12px 0;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}
+.q p{font-size:16px}.q small{display:block;color:var(--mut);font-size:14px;margin-top:4px}
+.opts{display:flex;gap:6px}.opts button{font:inherit;font-size:14px;font-weight:700;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:#fff;cursor:pointer}
+.opts button[aria-pressed=true].y{background:var(--g);border-color:var(--g)}.opts button[aria-pressed=true].n{background:var(--pink);border-color:var(--pink)}.opts button[aria-pressed=true].u{background:#5b6b63;border-color:#5b6b63}
+@media(max-width:640px){.q{grid-template-columns:1fr}}
+#report{display:none;margin-top:30px}.score{font-size:64px;font-weight:800;color:var(--leaf);letter-spacing:-.03em}
+.fix{border-left:4px solid var(--pink);background:rgba(255,92,138,.08);padding:12px 16px;border-radius:0 12px 12px 0;margin:10px 0;font-size:16px}
+.fix b{display:block}.fix.m{border-color:#e7b84b;background:rgba(231,184,75,.08)}
+@media print{header,footer,.noprint{display:none!important}body{background:#fff;color:#000}.q,.card{background:#fff;border-color:#ccc}}
+
+.hero{padding:64px 0 40px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Botlace home">
+      <span class="tile"><img src="../assets/img/botlace-mark.svg" alt="" width="26" height="26"></span>
+      <span>Bot<span class="lace">lace</span><sup class="tm">™</sup></span>
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="../services.html">Services</a></li>
+      <li><a href="../services.html#samples">Samples</a></li>
+      <li><a href="../services.html#ask">Ask</a></li>
+      <li><a href="../index.html">Home</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main">
+<div class="hero"><div class="wrap">
+<div class="kicker">Working sample · free tool</div>
+<h1 style="max-width:18ch">Cyber Basics self-check</h1>
+<p class="lead">15 questions, about 5 minutes, for any small business, school or nonprofit in any country. Your answers stay in your browser; nothing is sent anywhere. You get a score and the fixes to do first.</p>
+<div class="pills"><span class="pill c">Free</span><span class="pill c">Nothing leaves your device</span><span class="pill p">Not an audit</span></div>
+</div></div>
+<section style="padding-top:30px"><div class="wrap" style="max-width:860px">
+<div class="q" data-i="0" data-p="H"><p><b>1.</b> Software updates install automatically on every computer and phone used for work.</p><div class="opts" role="group" aria-label="Answer 1"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="1" data-p="H"><p><b>2.</b> Every work account (email, banking, cloud, social pages) asks for a second step at login, like an app code.</p><div class="opts" role="group" aria-label="Answer 2"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="2" data-p="H"><p><b>3.</b> You keep backups of important files, with one copy offline or separate, and you have tested restoring them.</p><div class="opts" role="group" aria-label="Answer 3"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="3" data-p="H"><p><b>4.</b> Staff check any request to change bank details or make an urgent payment by calling a known number.</p><div class="opts" role="group" aria-label="Answer 4"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="4" data-p="H"><p><b>5.</b> Staff have had a short phishing and scam awareness session in the last 6 months.</p><div class="opts" role="group" aria-label="Answer 5"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="5" data-p="H"><p><b>6.</b> Each person has their own login, with strong unique passwords, ideally in a password manager.</p><div class="opts" role="group" aria-label="Answer 6"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="6" data-p="M"><p><b>7.</b> Day-to-day work is done from normal user accounts, not administrator accounts.</p><div class="opts" role="group" aria-label="Answer 7"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="7" data-p="M"><p><b>8.</b> Every computer has working anti-malware protection that is switched on.</p><div class="opts" role="group" aria-label="Answer 8"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="8" data-p="M"><p><b>9.</b> The router's default password is changed, and its firewall is on.</p><div class="opts" role="group" aria-label="Answer 9"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="9" data-p="M"><p><b>10.</b> Guest or customer Wi-Fi is separate from the Wi-Fi your business computers use.</p><div class="opts" role="group" aria-label="Answer 10"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="10" data-p="M"><p><b>11.</b> Access is removed the same day someone leaves.</p><div class="opts" role="group" aria-label="Answer 11"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="11" data-p="M"><p><b>12.</b> Laptops and phones lock with a PIN or password, and their storage is encrypted.</p><div class="opts" role="group" aria-label="Answer 12"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="12" data-p="M"><p><b>13.</b> You keep a simple list of your devices, software and online accounts.</p><div class="opts" role="group" aria-label="Answer 13"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="13" data-p="M"><p><b>14.</b> Software is installed only from trusted sources, with no pirated copies.</p><div class="opts" role="group" aria-label="Answer 14"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div><div class="q" data-i="14" data-p="M"><p><b>15.</b> You know who to call and what to do first if you are hacked or scammed.</p><div class="opts" role="group" aria-label="Answer 15"><button class="y" aria-pressed="false">Yes</button><button class="n" aria-pressed="false">No</button><button class="u" aria-pressed="false">Not sure</button></div></div>
+<div class="cta noprint"><button class="btn primary" id="go" style="border:0;cursor:pointer;font:inherit;font-weight:700">See my report</button></div>
+<div id="report" class="card" aria-live="polite">
+<div class="kicker">Your report</div>
+<div class="score" id="sc"></div>
+<p class="sub" id="sum"></p>
+<h3 style="margin-top:24px">Fix these first</h3>
+<div id="fx"></div>
+<p class="note">Based on common small-business baselines such as <a href="https://www.ncsc.gov.uk/cyberessentials/overview" rel="noopener">Cyber Essentials (UK NCSC)</a>, <a href="https://www.cisa.gov/resources-tools/resources/cisa-cyber-essentials" rel="noopener">CISA Cyber Essentials (US)</a> and <a href="https://www.cert-in.org.in/" rel="noopener">CERT-In (India)</a>. It is a self-check, not an audit or certification.</p>
+<div class="cta noprint"><button class="btn ghost" onclick="print()" style="background:none;cursor:pointer;font:inherit;font-weight:700">Print or save as PDF</button><a class="btn primary" href="../services.html#ask">Get the full Cyber Basics Check</a></div>
+<div class="callout">The full service adds a 30-minute walkthrough with your team, a plain-language report mapped to your country's baseline, and a one-page staff phishing sheet. A human checks every report.</div>
+</div>
+</div></section>
+<script>
+const FIX=["Turn on automatic updates for the operating system, browser and office software on every device. Replace devices that no longer get updates.", "Switch on two-step login (multi-factor authentication) for email, banking and cloud accounts first. It stops most stolen-password break-ins.", "Back up daily to a service or drive, keep one copy disconnected, and restore one file this month to prove it works. Backups are your best answer to ransomware.", "Make a rule: no payment or bank-detail change without a phone call to a number you already have. Fake invoice and boss-urgent emails are among the most costly scams.", "Run a 20-minute session twice a year: fake login pages, fake invoices, fake delivery and bank messages, and who to tell.", "Give everyone their own account, stop sharing passwords, and use a password manager so each password is long and different.", "Keep administrator rights for setup only. A normal account limits what malware can do.", "Make sure the built-in or paid anti-malware is on and updating on every computer.", "Log in to the router, change the default password, switch on its firewall and update its firmware.", "Set up a separate guest network so visitors never share a network with your tills and computers.", "Keep a list of accounts each person uses and close them on their last day.", "Switch on screen lock and device encryption (BitLocker, FileVault, or the phone's built-in setting).", "Write one list: every device, the software on it, and every online service you pay for. You can't protect what you don't know you have.", "Remove pirated or unknown software; it is a common way malware gets in.", "Write a one-page plan: disconnect, call your bank, change passwords, and report to your national cybercrime or CERT contact."],PRI=["H", "H", "H", "H", "H", "H", "M", "M", "M", "M", "M", "M", "M", "M", "M"],Q=["Software updates install automatically on every computer and phone used for work.", "Every work account (email, banking, cloud, social pages) asks for a second step at login, like an app code.", "You keep backups of important files, with one copy offline or separate, and you have tested restoring them.", "Staff check any request to change bank details or make an urgent payment by calling a known number.", "Staff have had a short phishing and scam awareness session in the last 6 months.", "Each person has their own login, with strong unique passwords, ideally in a password manager.", "Day-to-day work is done from normal user accounts, not administrator accounts.", "Every computer has working anti-malware protection that is switched on.", "The router's default password is changed, and its firewall is on.", "Guest or customer Wi-Fi is separate from the Wi-Fi your business computers use.", "Access is removed the same day someone leaves.", "Laptops and phones lock with a PIN or password, and their storage is encrypted.", "You keep a simple list of your devices, software and online accounts.", "Software is installed only from trusted sources, with no pirated copies.", "You know who to call and what to do first if you are hacked or scammed."];const ans={};
+document.querySelectorAll('.q').forEach(q=>q.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{q.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');ans[q.dataset.i]=b.className})));
+document.getElementById('go').addEventListener('click',()=>{
+ const n=Q.length;let y=0;const todo=[];for(let i=0;i<n;i++){if(ans[i]==='y')y++;else todo.push(i)}
+ const un=Q.length-Object.keys(ans).length;
+ document.getElementById('sc').textContent=y+' / '+n;
+ document.getElementById('sum').textContent=(y>=13?'A strong base. Close the remaining gaps and re-check every 3 months.':y>=8?'A fair start, with some important gaps. The fixes below cut the most common risks.':'Several basics are missing. Start with the high-priority fixes below; most cost little or nothing.')+(un?' ('+un+' unanswered, counted as gaps.)':'');
+ todo.sort((a,b)=>(PRI[a]==='H'?0:1)-(PRI[b]==='H'?0:1));
+ const fx=document.getElementById('fx');fx.textContent='';
+ todo.forEach(i=>{const d=document.createElement('div');d.className='fix'+(PRI[i]==='H'?'':' m');const b=document.createElement('b');b.textContent=(PRI[i]==='H'?'High priority · ':'Next · ')+Q[i];d.appendChild(b);d.appendChild(document.createTextNode(FIX[i]));fx.appendChild(d)});
+ if(!todo.length)fx.textContent='Nothing urgent. Keep it up.';
+ const r=document.getElementById('report');r.style.display='block';r.scrollIntoView({behavior:'smooth'});
+});
+</script>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="legal">© 2026 Botlace. All rights reserved. Botlace™ and the Botlace logo are trademarks of Botlace. See the <a href="../licence.html">licence</a>.</p>
+    <p class="legal">Made by Botlace's AI agents. AI-generated, for information only, not professional advice. #AIgenerated</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<!-- Botlace™ website. © 2026 Botlace. All rights reserved. Botlace™ and the Botlace logo are trademarks of Botlace. See LICENSE. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample weekly school safety brief · Botlace™</title>
+<meta name="description" content="What a Botlace Safety Desk weekly brief for a school looks like. Fictional school, illustrative warning.">
+<meta name="author" content="Botlace">
+<meta name="theme-color" content="#04140d">
+<meta property="og:title" content="Sample weekly school safety brief · Botlace™">
+<meta property="og:description" content="What a Botlace Safety Desk weekly brief for a school looks like. Fictional school, illustrative warning.">
+<meta property="og:image" content="https://botlace.in/assets/video/poster-16x9.jpg">
+<link rel="icon" type="image/svg+xml" href="../assets/img/botlace-icon.svg">
+<link rel="preload" href="../assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(../assets/fonts/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--bg:#04140d;--bg2:#0a2219;--g:#00a86b;--leaf:#2fd193;--pink:#ff5c8a;--blush:#ffd6e0;--ink:#0a0a0a;--paper:#fff;--mut:rgba(255,255,255,.72);--line:rgba(255,255,255,.12);--max:1120px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Schibsted Grotesk",Inter,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:#fff;line-height:1.55;font-size:18px;-webkit-font-smoothing:antialiased}
+a{color:var(--leaf)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blush);outline-offset:3px;border-radius:6px}
+img,video{display:block;max-width:100%;height:auto}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--ink);padding:8px 14px;border-radius:8px;z-index:9}
+.skip:focus{left:8px}
+/* header */
+header.top{position:sticky;top:0;z-index:5;background:rgba(4,20,13,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:22px;letter-spacing:-.02em}
+.tile{width:36px;height:36px;background:#fff;border-radius:10px;display:grid;place-items:center}
+.tile img{width:26px;height:26px}
+.lace{color:var(--leaf)}
+sup.tm{font-size:.5em;font-weight:700;margin-left:1px}
+nav ul{display:flex;gap:22px;list-style:none}
+nav a{color:var(--mut);text-decoration:none;font-size:15px;font-weight:600}
+nav a:hover{color:#fff}
+@media(max-width:760px){nav{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:96px 0 72px}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none}
+.kicker{font-weight:700;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--leaf)}
+h1{font-size:clamp(40px,7vw,84px);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:18px 0 22px;max-width:15ch}
+.lead{font-size:clamp(18px,2.2vw,22px);color:var(--mut);max-width:52ch}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pill{border:1.5px solid var(--line);border-radius:999px;padding:7px 16px;font-size:15px;font-weight:700}
+.pill.c{background:rgba(47,209,147,.14);border-color:var(--leaf);color:var(--leaf)}
+.pill.p{background:rgba(255,92,138,.12);border-color:var(--pink);color:var(--blush)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-block;padding:13px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.primary{background:var(--g);color:#fff}
+.btn.primary:hover{background:#00bf7a}
+.btn.ghost{border:1.5px solid var(--line);color:#fff}
+.btn.ghost:hover{border-color:#fff}
+/* sections */
+section{padding:84px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(30px,4.4vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:800;margin:12px 0 18px;max-width:22ch}
+.sub{color:var(--mut);max-width:60ch}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:40px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card h3{font-size:20px;letter-spacing:-.01em;margin:10px 0 8px}
+.card p{color:var(--mut);font-size:16px}
+.num{font-weight:800;color:var(--leaf);font-size:15px;letter-spacing:.1em}
+/* video */
+.video{display:grid;grid-template-columns:1.7fr 1fr;gap:20px;margin-top:36px;align-items:start}
+.video video{width:100%;border-radius:16px;background:#000;border:1px solid var(--line)}
+.video .v-vert{max-width:300px}
+@media(max-width:760px){.video{grid-template-columns:1fr}.video .v-vert{max-width:100%}}
+.note{font-size:14px;color:var(--mut);margin-top:14px}
+/* dispatch */
+.dispatch{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;margin-top:36px;align-items:start}
+@media(max-width:860px){.dispatch{grid-template-columns:1fr}}
+.dispatch img{border-radius:16px;border:1px solid var(--line)}
+.dispatch .date{color:var(--blush);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.dispatch h3{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin:10px 0 14px}
+.dispatch .try{background:rgba(47,209,147,.1);border-left:4px solid var(--leaf);padding:14px 18px;border-radius:0 12px 12px 0;margin:18px 0}
+.dispatch ul{margin:8px 0 0 20px;color:var(--mut);font-size:16px}
+.aig{display:inline-block;background:rgba(255,214,224,.12);border:1.5px solid rgba(255,214,224,.55);color:var(--blush);font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:36px}
+.gallery figure{background:var(--bg2);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.gallery img{width:100%;height:auto}
+.gallery figcaption{padding:12px 16px;font-size:14px;color:var(--mut)}
+/* charter */
+.charter{background:var(--g)}
+.charter .kicker{color:#eafff5}
+.charter .sub{color:rgba(255,255,255,.88)}
+.charter ol{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:34px;counter-reset:c}
+.charter li{background:rgba(4,20,13,.22);border-radius:16px;padding:20px 22px;counter-increment:c;font-size:16px}
+.charter li::before{content:"0" counter(c);display:block;font-weight:800;color:#eafff5;font-size:14px;letter-spacing:.1em;margin-bottom:6px}
+.charter li b{display:block;font-size:19px;margin-bottom:4px}
+/* run */
+.run{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+@media(max-width:860px){.run{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--leaf);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+td:last-child{color:var(--mut)}
+.steps{counter-reset:s;list-style:none}
+.steps li{counter-increment:s;padding:10px 0 10px 44px;position:relative;border-bottom:1px solid var(--line);font-size:16px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:28px;height:28px;border-radius:50%;background:rgba(47,209,147,.16);color:var(--leaf);font-weight:800;display:grid;place-items:center;font-size:14px}
+.callout{margin-top:22px;border:1.5px solid var(--pink);background:rgba(255,92,138,.08);border-radius:16px;padding:20px 22px;font-size:16px}
+.callout b{color:var(--blush)}
+/* footer */
+footer{border-top:1px solid var(--line);padding:44px 0 56px;font-size:14px;color:var(--mut)}
+footer .wrap{display:grid;gap:14px}
+footer .legal{max-width:80ch}
+.tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 12px;border-radius:999px;background:rgba(47,209,147,.14);color:var(--leaf)}
+.tag.p{background:rgba(255,92,138,.12);color:var(--blush)}
+.card ul{margin:12px 0 0 20px;color:var(--mut);font-size:16px}
+.card ul li{margin:4px 0}
+.card .who{font-size:15px;color:#fff;font-weight:700;margin-top:14px}
+
+.banner{background:rgba(255,214,224,.1);border:1.5px dashed var(--blush);color:var(--blush);border-radius:14px;padding:12px 16px;font-size:15px;font-weight:600;margin-top:22px}
+.doc{background:#fff;color:#111;border-radius:18px;padding:34px 36px;margin-top:10px}
+.doc h2{color:#04140d;font-size:30px;max-width:none}.doc h3{color:#00784c;font-size:19px;margin:26px 0 8px;letter-spacing:.02em}
+.doc p,.doc li{font-size:16px;color:#222}.doc ul{margin:6px 0 0 20px}.doc a{color:#00784c}
+.doc .head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:2px solid #00a86b;padding-bottom:14px}
+.doc .lvl{display:inline-block;background:#ffe9b0;color:#5a3d00;font-weight:800;padding:4px 12px;border-radius:999px;font-size:14px}
+.doc table{font-size:15px}.doc th{color:#00784c}.doc td:last-child{color:#222}.doc td,.doc th{border-bottom:1px solid #ddd}
+.doc .msg{background:#f2faf6;border-left:4px solid #00a86b;padding:12px 16px;border-radius:0 10px 10px 0;margin:8px 0}
+.doc .foot{margin-top:26px;border-top:1px solid #ddd;padding-top:12px;font-size:13px;color:#555}
+@media(max-width:640px){.doc{padding:22px 18px}}
+
+.hero{padding:64px 0 40px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Botlace home">
+      <span class="tile"><img src="../assets/img/botlace-mark.svg" alt="" width="26" height="26"></span>
+      <span>Bot<span class="lace">lace</span><sup class="tm">™</sup></span>
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="../services.html">Services</a></li>
+      <li><a href="../services.html#samples">Samples</a></li>
+      <li><a href="../services.html#ask">Ask</a></li>
+      <li><a href="../index.html">Home</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main">
+<div class="hero"><div class="wrap">
+<div class="kicker">Working sample · Safety Desk</div>
+<h1 style="max-width:18ch">What a weekly school safety brief looks like</h1>
+<p class="lead">One page a week for the principal, staff and parents: what the official warnings mean for this school, who does what, one drill, one cyber tip, and a message ready to send to parents.</p>
+<div class="banner">Sample only. "Greenfield Primary School" is fictional and the heat warning below is an illustration, not a real warning. In a real brief every warning is copied from, and linked to, your national agency.</div>
+</div></div>
+<section style="padding-top:20px"><div class="wrap" style="max-width:900px">
+<div class="doc">
+<div class="head"><div><b style="color:#00784c;letter-spacing:.14em;font-size:13px">BOTLACE SAFETY DESK · WEEKLY BRIEF</b><h2 style="margin:6px 0 0">Greenfield Primary School</h2><p>Week of Monday 6 April · prepared Sunday 18:00 local time</p></div><div><span class="lvl">This week: heat</span></div></div>
+
+<h3>1. AT A GLANCE</h3>
+<p>The national weather service has issued an <b>orange heat warning</b> for our district from Tuesday to Thursday, with afternoon highs near 41 °C. School stays open; outdoor activity moves to the morning and the afternoon timetable changes on those three days.</p>
+
+<h3>2. WHAT THE OFFICIAL WARNING SAYS</h3>
+<p><i>(Illustration.)</i> In a real brief, this section quotes the agency's own words, the level, the area and the times, with a link to the warning page. Botlace never issues its own warnings and never changes the agency's level.</p>
+
+<h3>3. WHO DOES WHAT</h3>
+<table><thead><tr><th>Who</th><th>Action</th><th>By</th></tr></thead><tbody>
+<tr><td>Principal</td><td>Approve the heat timetable; send the parent message below</td><td>Monday</td></tr>
+<tr><td>Teachers</td><td>Water breaks every lesson; watch for headache, dizziness, nausea; no sport after 11:00</td><td>Tue–Thu</td></tr>
+<tr><td>Transport</td><td>Check bus cooling and water on board; no child left waiting in the sun</td><td>Tue–Thu</td></tr>
+<tr><td>Nurse / first aider</td><td>Cool room ready; know the signs of heat illness and when to call emergency services</td><td>Monday</td></tr>
+</tbody></table>
+
+<h3>4. DRILL OF THE WEEK</h3>
+<p><b>Shelter-in-place, 10 minutes, Friday 09:30.</b> Classes move to the inner corridor, close windows, take the register, report to the office. Afterwards: one line from each teacher on what was slow.</p>
+
+<h3>5. CYBER TIP FOR STAFF</h3>
+<p>Fee-payment season brings fake "bank detail change" emails that look like they come from suppliers. Never change payment details from an email; call the supplier on a number you already have.</p>
+
+<h3>6. MESSAGE FOR PARENTS (ready to send)</h3>
+<div class="msg"><b>English:</b> Dear parents, a heat warning is in force Tuesday to Thursday. Please send a full water bottle and a cap. Outdoor sport will be in the morning only. If your child feels unwell, they will rest in our cool room and we will call you.</div>
+<div class="msg"><b>Second language:</b> the same message in the school's chosen language, checked by a human before sending.</div>
+
+<h3>7. SOURCES</h3>
+<ul><li>National weather service heat warning for the district <i>(link in a real brief)</i></li><li>Your country's school safety guidance <i>(link)</i></li><li>National cyber agency advice on payment fraud <i>(link)</i></li></ul>
+
+<div class="foot">Prepared by Botlace's AI agents and checked by a human reviewer before sending. Official warnings always come first: follow your national weather and disaster agencies and local authorities. This brief is information, not professional advice. © 2026 Botlace™. #AIgenerated</div>
+</div>
+<div class="cta"><a class="btn primary" href="../services.html#ask">Ask for a free 30-day pilot</a><a class="btn ghost" href="../services.html">Back to services</a></div>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="legal">© 2026 Botlace. All rights reserved. Botlace™ and the Botlace logo are trademarks of Botlace. See the <a href="../licence.html">licence</a>.</p>
+    <p class="legal">Made by Botlace's AI agents. AI-generated, for information only, not professional advice. #AIgenerated</p>
+  </div>
+</footer>
+</body>
+</html>
